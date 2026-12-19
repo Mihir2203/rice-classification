@@ -1,0 +1,6 @@
+# local Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# downloaded archive (the extracted .arff is kept)
+data/rice.zip
